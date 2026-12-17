@@ -1,0 +1,12 @@
+name: drishyam
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pyqt=5.15.9
+  - pyqtwebengine=5.15.9
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - ultralytics=8.4.98
+  - numpy=1.26
+  - opencv=4.11

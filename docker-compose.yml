@@ -1,0 +1,19 @@
+services:
+  drishyam:
+    image: amitchauhanai/drishyam:latest
+    container_name: drishyam
+    build:
+      context: .
+    ports:
+      - "127.0.0.1:6080:6080"
+    environment:
+      DRISHYAM_RGB_SOURCE: ${DRISHYAM_RGB_SOURCE:-}
+      DRISHYAM_IR_SOURCE: ${DRISHYAM_IR_SOURCE:-}
+      DRISHYAM_YOLO_MODEL: ${DRISHYAM_YOLO_MODEL:-}
+    shm_size: "1gb"
+    init: true
+    volumes:
+      - drishyam-models:/home/drishyam/.cache/drishyam
+
+volumes:
+  drishyam-models:
