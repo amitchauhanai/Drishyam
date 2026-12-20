@@ -176,7 +176,7 @@ The noVNC port is bound to localhost and has no password. Do not expose port `60
 
 ```text
 Drishyam/
-├── main.py                  # PyQt5 dashboard, map, cameras, and YOLO
+├── main.py                  # PyQt5 dashboard, map, cameras, and YOLO and other models
 ├── requirements.txt         # pip dependencies
 ├── environment.yml          # Conda dependencies for native platforms
 ├── Dockerfile               # Multi-architecture desktop container
